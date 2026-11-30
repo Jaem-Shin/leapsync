@@ -65,14 +65,22 @@ LeapSync는 코드 서명이 없어서 “Windows의 PC 보호” 창이 뜰 수
 
 프로젝트는 작업 공간 폴더 안에 두고, Claude는 그 안의 폴더에서 엽니다. 작업 공간 밖에서 연 대화는 옮겨지지 않습니다.
 
+하루는 이렇게 지나갑니다.
+
+1. 아침, 회사 PC에 드라이브를 꽂고 **작업 시작**. 어젯밤 집에서 하던 대화가 Claude 앱 사이드바에 그대로 있습니다.
+2. 퇴근할 때 **작업 종료**. Claude 앱을 닫으면(창의 **Claude 끄기**로 닫아도 됩니다) 오늘 한 대화를 드라이브에 저장하고 드라이브를 꺼냅니다.
+3. 집 PC에 꽂고 다시 **작업 시작**. 회사에서 하던 세션을 골라 이어서 씁니다.
+
+왼쪽이 작업 시작, 오른쪽이 작업 종료입니다. 그림 아래 자막에 단계마다 무엇을 하는지 나오고, 창에서 진하게 보이는 버튼이 지금 누를 차례입니다.
+
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/images/demo-start-dark.gif">
-    <img src="docs/images/demo-start-light.gif" alt="작업 시작: 다른 PC에서 한 대화를 이 PC로 가져오고 Claude를 켠다" width="380">
+    <img src="docs/images/demo-start-light.gif" alt="작업 시작: 회사에서 작업을 마친 드라이브를 집 PC에 꽂고 작업 시작을 누르면, 대화 기록과 앱 세션 목록을 가져오고 Claude 앱을 켠다" width="400">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/images/demo-end-dark.gif">
-    <img src="docs/images/demo-end-light.gif" alt="작업 종료: Claude가 꺼지길 기다렸다가 드라이브에 저장하고 꺼낸다" width="380">
+    <img src="docs/images/demo-end-light.gif" alt="작업 종료: Claude 앱이 꺼지길 기다렸다가 대화 기록과 앱 세션 목록을 드라이브에 저장하고 드라이브를 꺼낸다" width="400">
   </picture>
 </p>
 

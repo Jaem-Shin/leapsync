@@ -66,14 +66,22 @@ LeapSync is not code-signed, so Windows may show “Windows protected your PC”
 
 Keep your projects inside the workspace folder and open Claude in those folders. Conversations opened outside the workspace are not carried.
 
+A day with LeapSync:
+
+1. Morning: plug the drive into your work PC and press **작업 시작** (Start). Last night's conversations from home are in the Claude app's sidebar.
+2. Leaving work: press **작업 종료** (End). Close the Claude app (or press **Claude 끄기** in the window); LeapSync saves today's conversations to the drive and ejects it.
+3. At home: plug it in and press **작업 시작** again. Pick the session you had open at work and keep going.
+
+Left: Start. Right: End. Each step is captioned in the animation, and the dark button in the window is the one to press next.
+
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/images/demo-start-dark.gif">
-    <img src="docs/images/demo-start-light.gif" alt="Start: brings the conversations from the other PC onto this one and opens Claude" width="380">
+    <source media="(prefers-color-scheme: dark)" srcset="docs/images/demo-start-dark-en.gif">
+    <img src="docs/images/demo-start-light-en.gif" alt="Start: plug in the drive from your work PC, press Start, LeapSync brings the conversations and session list onto this PC and opens Claude" width="400">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/images/demo-end-dark.gif">
-    <img src="docs/images/demo-end-light.gif" alt="End: waits for Claude to close, saves to the drive and ejects it" width="380">
+    <source media="(prefers-color-scheme: dark)" srcset="docs/images/demo-end-dark-en.gif">
+    <img src="docs/images/demo-end-light-en.gif" alt="End: press End, LeapSync waits for Claude to close, saves to the drive and ejects it" width="400">
   </picture>
 </p>
 
