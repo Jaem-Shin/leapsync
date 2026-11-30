@@ -16,6 +16,14 @@
   <img src="docs/images/window-dark.png" alt="LeapSync 어두운 화면" width="380">
 </p>
 
+## 이런 분께
+
+- 집 PC와 회사 PC, 데스크톱과 노트북처럼 두 곳 이상에서 Claude Code를 씁니다.
+- 클라우드가 아니라 내 PC에서 도는 세션을 쓰고, 프로젝트는 외장 드라이브에 들고 다닙니다.
+- 어제 다른 PC에서 하던 대화를 오늘 그 자리에서 그대로 이어 가고 싶습니다.
+
+집과 회사를 오가며 쓰려고 만든 도구입니다.
+
 ## 하는 일
 
 | 버튼 | 하는 일 |
@@ -56,6 +64,17 @@ LeapSync는 코드 서명이 없어서 “Windows의 PC 보호” 창이 뜰 수
 | 끝 | LeapSync → **작업 종료** → “드라이브를 뽑아도 됩니다” → 뽑기 |
 
 프로젝트는 작업 공간 폴더 안에 두고, Claude는 그 안의 폴더에서 엽니다. 작업 공간 밖에서 연 대화는 옮겨지지 않습니다.
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/images/demo-start-dark.gif">
+    <img src="docs/images/demo-start-light.gif" alt="작업 시작: 다른 PC에서 한 대화를 이 PC로 가져오고 Claude를 켠다" width="380">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/images/demo-end-dark.gif">
+    <img src="docs/images/demo-end-light.gif" alt="작업 종료: Claude가 꺼지길 기다렸다가 드라이브에 저장하고 꺼낸다" width="380">
+  </picture>
+</p>
 
 ## 다른 PC에서 처음
 

@@ -17,6 +17,14 @@
   <img src="docs/images/window-dark.png" alt="LeapSync window, dark" width="380">
 </p>
 
+## Who it's for
+
+- You use Claude Code on two or more machines: home and work PC, desktop and laptop.
+- Your sessions run on your own PCs, not in the cloud, and your projects live on an external drive.
+- You want to pick up yesterday's conversation from the other PC right where you left it.
+
+I built it for going back and forth between home and work.
+
 ## What it does
 
 | Button | What happens |
@@ -57,6 +65,17 @@ LeapSync is not code-signed, so Windows may show “Windows protected your PC”
 | Finish | LeapSync → **작업 종료** → “드라이브를 뽑아도 됩니다” (safe to unplug) → unplug |
 
 Keep your projects inside the workspace folder and open Claude in those folders. Conversations opened outside the workspace are not carried.
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/images/demo-start-dark.gif">
+    <img src="docs/images/demo-start-light.gif" alt="Start: brings the conversations from the other PC onto this one and opens Claude" width="380">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/images/demo-end-dark.gif">
+    <img src="docs/images/demo-end-light.gif" alt="End: waits for Claude to close, saves to the drive and ejects it" width="380">
+  </picture>
+</p>
 
 ## On another PC
 
